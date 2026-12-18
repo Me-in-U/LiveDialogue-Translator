@@ -1,4 +1,12 @@
-# LiveDialogue-Translator
+[English](README.md) | [한국어](docs/readme/README.ko.md)
+
+<div align="center">
+  <img src="src/LiveDialogueTranslator.App/Assets/IconSizes/LiveDialogueTranslator-256.png" width="88" alt="LiveDialogue Translator" />
+  <h1>LiveDialogue Translator</h1>
+  <p>Turn microphone and system audio into translated captions with speaker labels.</p>
+  <p>Supported system | Windows x64 | C# / WPF | .NET 8</p>
+  <p><a href="https://github.com/Me-in-U/LiveDialogue-Translator/releases/latest/download/LiveDialogueTranslatorSetup-x64.exe"><strong>Download for Windows</strong></a> | <a href="https://github.com/Me-in-U/LiveDialogue-Translator/releases">Release history</a></p>
+</div>
 
 LiveDialogue Translator is a local-first Windows desktop captioning app. It captures
 system audio and microphone audio directly, runs local speech-to-text, assigns
